@@ -1,4 +1,4 @@
-## 📌 Šablóna SJ 2025 – PHP Cvičenia
+## 📌 Šablóna SJ 2026 – PHP Cvičenia
 
 Tento projekt slúži ako podklad pre cvičenia z predmetu Skriptovacie jazyky, kde sa študenti postupne učia nové funkcionality vrámci jazyka PHP.
 
@@ -52,7 +52,7 @@ Apache je open-source webový server, ktorý sa používa na poskytovanie webov�
 ** Note: Repozitár musí byť uložený v priečinku `htdocs` **
 2. Otvorte webový prehliadač a zadaj do adresného riadku:
 ```
-http://localhost/sablonaSJ2025/index.php
+http://localhost/sablona_sj_2026/index.php
 ```
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -70,7 +70,7 @@ Ak chcete pracovať so svojou vlastnou kópiou repozitára, môžete si ho forkn
 1. Kliknite na tlačidlo Fork v hornej časti GitHub stránky - > Vytvorí sa kópia repozitára vo vašom účte
 2. Naklonujte ju: 
 ```
-git clone https://github.com/mrsZemiak/sablonaSJ2025.git
+git clone https://github.com/mrsZemiak/sablona_sj_2026.git
 ```
 3. Následne môžete pracovať na tejto kópii
 
