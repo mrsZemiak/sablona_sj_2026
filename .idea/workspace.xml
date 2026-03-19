@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9d6a17f1-5681-4443-9304-604d5f21b277" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/data/datas.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -33,7 +34,7 @@
   &quot;keyToString&quot;: {
     &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/cviko__11__03__12__03__2026&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/cviko__18__03__19__03__2026&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Applications/XAMPP/xamppfiles/htdocs/sablona_sj_2026&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -64,6 +65,8 @@
       <workItem from="1773325730870" duration="1026000" />
       <workItem from="1773774344684" duration="451000" />
       <workItem from="1773829185553" duration="2159000" />
+      <workItem from="1773867603508" duration="669000" />
+      <workItem from="1773914805419" duration="234000" />
     </task>
     <servers />
   </component>
